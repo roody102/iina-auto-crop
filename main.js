@@ -88,7 +88,7 @@ function debugRecord(analysis, stage, details = {}) {
   try {
     if (!analysis.debugRecords) analysis.debugRecords = [];
     analysis.debugRecords.push(JSON.stringify({
-      timestamp: new Date().toISOString(), version: "1.5.0-rc.2", minVerticalBarFraction: MIN_VERTICAL_BAR_FRACTION,
+      timestamp: new Date().toISOString(), version: "1.5.0-rc.3", minVerticalBarFraction: MIN_VERTICAL_BAR_FRACTION,
       path: analysis.path, stage, ...details,
     }));
   } catch (error) {
@@ -893,4 +893,4 @@ event.on("mpv.end-file", () => {
   updateDiagnosticMenu();
 });
 
-console.log(`Auto Crop 1.5.0-rc.2 loaded. Mode: ${activationMode()}; press C to toggle.`);
+console.log(`Auto Crop 1.5.0-rc.3 loaded. Mode: ${activationMode()}; press C to toggle.`);

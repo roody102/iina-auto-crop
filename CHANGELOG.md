@@ -2,7 +2,12 @@
 Versions below 1.5.0 were private development/test releases. Dates are omitted where not established.
 
 ## 1.5.0 — planned first public release
-Not published. Final repository/update metadata, license and clean-install verification are pending.
+Not published. Update metadata and MIT license are configured; end-to-end updates and clean-install verification are pending.
+
+## 1.5.0-rc.3
+- Configure GitHub updates for roody102/iina-auto-crop with ghVersion 1.
+- Keep detection, cache, menus and shortcuts unchanged from RC.2.
+- Remote update test remains pending while the repository is private.
 
 ## 1.5.0-rc.2
 - English documentation, build tooling and GitHub preparation files.

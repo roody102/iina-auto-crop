@@ -2,6 +2,7 @@
 Status: local RC preparation, not published.
 
 ## Completed
+- [x] RC.2 native smoke tests reported by user on 2026-11-29: Yellowstone Auto crop and cache reuse, The Dark Knight IMAX Forced Crop on/off.
 - [x] User-tested beta with Forced Crop and 3% threshold.
 - [x] English menu/dialogs in RC.1, visually accepted by the user.
 - [x] English user documentation and support templates.
@@ -12,8 +13,8 @@ Status: local RC preparation, not published.
 - [x] GitHub repository: roody102/iina-auto-crop (created by the user); public author: roody102.
 - [x] MIT selected by the user on 2026-11-29; LICENSE added.
 - [ ] Complete source provenance/attribution review before publication.
-- [ ] Configure real ghRepo and ghVersion.
-- [ ] Test the GitHub update path and stable/beta separation.
+- [x] RC.3: ghRepo roody102/iina-auto-crop; ghVersion 1.
+- [ ] Test the GitHub update path after public availability; keep beta code off main (see UPDATES.md).
 - [ ] Validate the clean-install guide on a temporary macOS account.
 - [ ] Verify RC.2 reads/writes v7 and leaves old cache files unchanged in native IINA.
 - [ ] Check minimum supported IINA/macOS claims against actual tested environments.

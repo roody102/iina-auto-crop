@@ -19,10 +19,10 @@ The username/repository pair will supply ghRepo in Info.json. Decide the public 
 IINA documents ghRepo and an increasing integer ghVersion for GitHub updates:
 [development guide](https://docs.iina.io/pages/dev-guide.html) and
 [distribution guide](https://docs.iina.io/pages/creating-plugins.html).
-The current local RC deliberately has no fictitious repository value.
+RC.3 sets ghRepo to roody102/iina-auto-crop and ghVersion to 1. See [verified update behavior](UPDATES.md). Native update testing remains blocked by private repository visibility.
 
 Before publishing:
-1. Set the real ghRepo and an initial ghVersion.
+1. Keep the configured ghRepo and increase ghVersion for each distributed update.
 2. Test installing an older candidate from the repository, then a newer candidate with an increased counter.
 3. Check that IINA offers the update and that preferences/data survive.
 4. Do not assume GitHub's prerelease checkbox alone separates beta updates from stable users. Test the actual update path; keep experimental code off the stable distribution path.
