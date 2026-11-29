@@ -1,0 +1,20 @@
+{
+  "name": "Auto Crop",
+  "identifier": "pl.roody102.iina.autocrop-ultrawide",
+  "version": "1.5.0-rc.2",
+  "description": "Safely removes top and bottom black bars in local videos, with optional manual Forced Crop for ultrawide viewing.",
+  "author": {
+    "name": "roody102"
+  },
+  "entry": "main.js",
+  "preferenceDefaults": {
+    "activationMode": "auto",
+    "diagnosticsEnabled": false,
+    "diagnosticEpoch": 0,
+    "cacheEpoch": 0
+  },
+  "permissions": [
+    "show-osd",
+    "file-system"
+  ]
+}

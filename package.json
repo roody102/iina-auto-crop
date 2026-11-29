@@ -1,0 +1,11 @@
+{
+  "name": "iina-auto-crop",
+  "version": "1.5.0-rc.2",
+  "private": true,
+  "scripts": {
+    "test": "node tests/test.cjs && node tests/test-fc.cjs",
+    "build": "python3 scripts/build.py"
+  },
+  "license": "MIT",
+  "author": "roody102"
+}
