@@ -12,5 +12,5 @@ Test material: Yellowstone S05E01, known 1080p reference case.
 
 Environment inspected afterward: IINA 1.5.2, macOS 27.2.1, Apple Silicon, external FFmpeg and FFprobe 8.1.2.
 This used a separate account, not an empty computer. Existing IINA and external dependencies were shared. Installing dependencies from scratch was not tested.
-Native GitHub updates and data preservation across that update remain pending.
+Follow-up native GitHub update RC.3 → 1.5.0 passed: correct installed version after restart, saved Yellowstone decision reused, Auto/logging defaults preserved and no repeat update offered.
 Older-cache byte-for-byte preservation was not established by this user test; source/automated checks cover isolated cache paths.

@@ -1,9 +1,9 @@
 # GitHub updates
 
 ## Configuration
-Prepared 1.5.0 uses ghVersion 2; RC.3 remains the installed update-test baseline.
+1.5.0 uses ghVersion 2. Native update from RC.3 passed on 2026-11-30.
 RC.3 uses ghRepo roody102/iina-auto-crop and ghVersion 1.
-The visible version remains 1.5.0-rc.3; ghVersion is an independent increasing integer.
+The visible release version is 1.5.0; ghVersion is an independent increasing integer.
 RC.2 has no update metadata and must be replaced manually once.
 
 ## Verified upstream behavior
@@ -22,7 +22,10 @@ Therefore:
 - Prepared 1.5.0 uses ghVersion 2; every later distributed update must increase it.
 - Preserve identifier, preference keys and crops-v7.json across this update.
 
-## Native test still required
+## Native test completed on 2026-11-30
+User confirmed update to 1.5.0, restart, cache reuse without analysis, Auto mode and logging-off preserved, and no further update offered. The test used main.zip before the first release asset existed. Forced Crop was previously tested separately, not re-reported during this update test.
+
+### Procedure for future updates
 1. Manually install RC.3 (counter 1); preserve existing data and preferences.
 2. Finish publication review before making the repository public. Changing visibility requires the user's publication decision.
 3. Make reviewed 1.5.0 source public with counter 2. With no release asset yet, IINA downloads main.zip; keep main frozen. Test this path before publishing the first release asset. For later releases, keep main metadata and the latest release installer synchronized.

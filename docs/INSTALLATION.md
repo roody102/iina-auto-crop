@@ -26,9 +26,9 @@ Homebrew is a suggested installer, not a runtime dependency of the plugin. Check
 Auto Crop searches /opt/homebrew/bin, then /usr/local/bin, then asks IINA to locate each tool by name. Both programs must be executable, compatible with your Mac, and reachable there. A command working in Terminal does not prove that an application launched from Finder can find it. See [troubleshooting](TROUBLESHOOTING.md).
 
 ## 3. Install the plugin
-Open the supplied **AutoCrop-1.5.0.iinaplgz** with IINA. Review the requested permissions, confirm installation, and check that Auto Crop is enabled in IINA's plugin settings. Restart IINA.
+Download **AutoCrop-1.5.0.iinaplgz** from [GitHub Releases](https://github.com/roody102/iina-auto-crop/releases/latest) and open it with IINA. Review the requested permissions, confirm installation, and check that Auto Crop is enabled in IINA's plugin settings. Restart IINA.
 
-If Finder does not associate the package with IINA, use Open With → IINA. IINA also supports installing plugins from a GitHub repository once the project is published. See the [official plugin distribution guide](https://docs.iina.io/pages/creating-plugins.html).
+If Finder does not associate the package with IINA, use Open With → IINA. IINA also supports installing plugins from a GitHub repository using https://github.com/roody102/iina-auto-crop. See the [official plugin distribution guide](https://docs.iina.io/pages/creating-plugins.html).
 
 This package replaces earlier versions with the same plugin identifier. Do not install a second development copy alongside it.
 
@@ -43,6 +43,6 @@ Diagnostic logging is optional and off by default. Enable it only when needed.
 Since RC.2, the release line uses **crops-v7.json** for Auto decisions. It leaves crops-v6.json and crops-v6-beta-3pct.json in place but does not import them. Upgrading from an older cache generation causes a fresh analysis as you open each video. Updating from RC.2 or RC.3 preserves the existing v7 cache. Preferences and diagnostic log locations stay the same. Forced Crop is never carried over as a saved decision.
 
 ## Updates and removal
-RC.3 and 1.5.0 include GitHub update metadata. While the repository is private, install supplied packages manually: IINA does not inherit your browser or ChatGPT GitHub login. After public availability, IINA can check for a greater update counter and offer an update. This does not mean silent installation. RC.2 and earlier packages without update metadata need one manual replacement first.
+RC.3 and 1.5.0 include GitHub update metadata. IINA can check the public GitHub repository for a greater update counter and offer an update. This does not mean silent installation. RC.2 and earlier packages without update metadata need one manual replacement first.
 
 To stop using Auto Crop, turn off an active crop, disable or remove the plugin in IINA's plugin settings, and restart IINA. Data retention after removal depends on IINA; the [data guide](DIAGNOSTICS.md) lists the plugin's own files if you want to inspect them. Do not delete IINA's entire plugins or settings directory.

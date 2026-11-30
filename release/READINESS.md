@@ -1,5 +1,5 @@
 # Release readiness
-Status: 1.5.0 prepared in the private repository. Not published.
+Status: repository public; native update test passed. Release publication authorized on 2026-11-30.
 
 ## Completed
 - [x] Beta tests of Forced Crop and 3% threshold.
@@ -11,10 +11,10 @@ Status: 1.5.0 prepared in the private repository. Not published.
 - [x] ghRepo roody102/iina-auto-crop, final ghVersion 2; identifier and v7 cache retained.
 - [x] Final package and repository checks recorded in FINAL-REVIEW.md.
 
-## Publication sequence still to perform
-1. Owner approves making the repository and its history public.
-2. Expose the reviewed 1.5.0 source and verify unauthenticated access to Info.json and main archive.
-3. From installed RC.3, check for updates in IINA, accept 1.5.0, verify version, saved decisions and preferences; recheck for no further update.
+## Publication sequence
+1. DONE — Owner approved public visibility.
+2. DONE — Public Info.json and main.zip verified without authentication.
+3. DONE — User confirmed RC.3 → 1.5.0 update, version, saved decisions, defaults and no repeat update.
 4. Publish matching 1.5.0 release/tag, installer and checksum; verify source/asset correspondence.
 5. Submit IINA plugin listing.
 
@@ -24,8 +24,8 @@ Until step 4 there is no release asset, so IINA's fallback downloads main.zip. K
 - Fresh user account is not a clean machine: dependency installation from scratch remains untested.
 - Minimum supported IINA/macOS versions are not established.
 - Uninstall/reinstall, Intel, rotated video and non-square-pixel material are not newly verified by the fresh-account test.
-- Native GitHub update is not yet verified.
-- Existing RC.3 installation is retained as the update-test starting point; do not manually replace it with 1.5.0 before the test.
+- Native main.zip update path is verified; the release-asset path requires post-publication download verification.
+- User now has 1.5.0 following the successful native update.
 
 ## Later work
 Optional AR monitoring / Dynamic Crop, metadata-assisted detection, translations and outreach.

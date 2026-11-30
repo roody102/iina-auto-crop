@@ -1,12 +1,12 @@
 # Changelog
 Versions below 1.5.0 were private development/test releases. Dates are omitted where not established.
 
-## 1.5.0 — prepared first public release
-Not published. GitHub counter 2 prepares an update from RC.3 (counter 1).
+## 1.5.0 — 2026-11-30
+First public release, GitHub update counter 2.
 - RC.3 fresh-account smoke test passed on 2026-11-30; existing dependencies were shared.
 - Corrected package documentation links and compatibility claims.
 - Crop behavior unchanged from RC.3; only version strings and stale comments changed in main.js.
-- Native GitHub update remains pending public availability.
+- Native RC.3 → 1.5.0 GitHub update passed, preserving settings and saved decisions.
 
 ## 1.5.0-rc.3
 - Configure GitHub updates for roody102/iina-auto-crop with ghVersion 1.

@@ -3,7 +3,7 @@ Remove embedded black bars during local video playback on macOS — built for ul
 
 Auto Crop detects top and bottom black bars, checks samples across a video, and applies a static crop without stretching or re-encoding the file. If the evidence is inconclusive, it leaves the video uncropped.
 
-**Prepared release: 1.5.0.** Publication and the end-to-end GitHub update test are pending.
+**Version 1.5.0** · [Download the plugin](https://github.com/roody102/iina-auto-crop/releases/latest) · [Installation guide](docs/INSTALLATION.md)
 
 ![Schematic before and after cropping](docs/assets/crop-comparison.svg)
 
