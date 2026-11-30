@@ -1,11 +1,11 @@
 # IINA Auto Crop
-Remove embedded black bars during local video playback on macOS — built for ultrawide displays.
+**Remove black bars from movies on an ultrawide monitor with IINA for macOS.**
 
-Auto Crop detects top and bottom black bars, checks samples across a video, and applies a static crop without stretching or re-encoding the file. If the evidence is inconclusive, it leaves the video uncropped.
+Auto Crop is a free, open-source IINA plugin for local video playback on ultrawide displays, including 21:9 monitors. It detects embedded top and bottom black bars (letterboxing), checks samples across a video, and applies a static crop without stretching or re-encoding the file. If the evidence is inconclusive, it leaves the video uncropped.
 
 **Version 1.5.0** · [Download the plugin](https://github.com/roody102/iina-auto-crop/releases/latest) · [Installation guide](docs/INSTALLATION.md)
 
-![Schematic before and after cropping](docs/assets/crop-comparison.svg)
+![How Auto Crop removes embedded letterbox bars during movie playback on an ultrawide display](docs/assets/crop-comparison.svg)
 
 ## Before you install
 You need **IINA with plugin support**, **FFmpeg and FFprobe installed separately**, and a local video file. The plugin package does not include these tools. Homebrew is the recommended installation route; its own macOS/hardware requirements also apply.
@@ -38,8 +38,16 @@ See [usage and on-screen messages](docs/USAGE.md).
 - Already-cropped video usually needs no further crop. Dark samples may still produce an inconclusive result.
 - Local files only: this plugin does not crop Netflix, browser video, or network streams.
 
-## If you are coming from VLC
-A movie may have black bars encoded inside its video frame. On an ultrawide screen, that can leave unused space on all sides. Auto Crop is an **IINA plugin for macOS**, not a VLC extension. Install IINA and the required tools, then open the same local video in IINA.
+## Black bars on an ultrawide monitor: common questions
+
+### Why does a widescreen movie have black bars on all four sides?
+A movie can store a wide picture inside a 16:9 video frame, with black bars encoded above and below it. Fitting that whole frame onto an ultrawide monitor can add empty space at the sides as well. Auto Crop removes detected embedded top/bottom bars during playback so the actual picture can use more of the display.
+
+### Will this make every movie fill a 21:9 or 32:9 screen?
+No. Auto Crop preserves the picture's aspect ratio and does not stretch it to fit the monitor. A cinematic image can still leave side bars on a wider display. Auto mode may also decline a crop when samples are too dark or show a changing aspect ratio. Manual Forced Crop is an optional compromise, not a guarantee of an exact screen fit.
+
+### Can I use it with VLC on Mac?
+Auto Crop is an **IINA plugin for macOS**, not a VLC extension. If you are looking for automatic black bar removal while watching local movies, install IINA and the [required tools](docs/INSTALLATION.md), then open the same video in IINA. The video file itself is not modified.
 
 ## Help and project details
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
