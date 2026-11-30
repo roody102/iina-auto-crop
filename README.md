@@ -3,12 +3,14 @@ Remove embedded black bars during local video playback on macOS — built for ul
 
 Auto Crop detects top and bottom black bars, checks samples across a video, and applies a static crop without stretching or re-encoding the file. If the evidence is inconclusive, it leaves the video uncropped.
 
-**Release candidate: 1.5.0-rc.3.** This is a local publication preview, not a published stable release. GitHub update metadata is configured; remote updates require this repository to be public and the end-to-end update test is pending.
+**Prepared release: 1.5.0.** Publication and the end-to-end GitHub update test are pending.
 
 ![Schematic before and after cropping](docs/assets/crop-comparison.svg)
 
 ## Before you install
-You need **IINA 1.4.4 or newer with plugin support**, **FFmpeg and FFprobe installed separately**, and a local video file. The plugin package does not include these tools. Homebrew is the recommended installation route; its own macOS/hardware requirements also apply.
+You need **IINA with plugin support**, **FFmpeg and FFprobe installed separately**, and a local video file. The plugin package does not include these tools. Homebrew is the recommended installation route; its own macOS/hardware requirements also apply.
+
+Use a current IINA release. Recent testing used the IINA 1.5.x line; older-version compatibility has not been fully verified.
 
 Start with the [installation guide](docs/INSTALLATION.md). No account, API key, or separate test logger is required to run Auto Crop.
 
@@ -45,7 +47,7 @@ A movie may have black bars encoded inside its video frame. On an ultrawide scre
 - [How detection works](docs/HOW-IT-WORKS.md)
 - [Changelog](CHANGELOG.md) and [historical cache criteria](docs/CACHE-HISTORY.md)
 - [Report a problem](CONTRIBUTING.md)
-- [Release preparation](release/READINESS.md)
+- [Related projects and acknowledgements](docs/ACKNOWLEDGEMENTS.md)
 
 IINA, mpv, and FFmpeg are separate projects. This package contains JavaScript and documentation, not their binaries. The plugin uses their playback, filter, and process interfaces; it is not an official IINA plugin.
 

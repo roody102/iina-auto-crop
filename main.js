@@ -1,5 +1,5 @@
 /*
- * Auto Crop for IINA 1.4.4+
+ * Auto Crop for IINA
  *
  * Press C once to analyze the current local video with FFmpeg cropdetect and
  * apply the detected crop. Press C again to remove only this plugin's filter.
@@ -11,7 +11,7 @@ const FILTER_LABEL = "@autocrop_ultrawide";
 const LEGACY_FILTER_LABEL = "@fitheight";
 // Earlier caches contain candidates without multi-point validation.
 const CACHE_PATH = "@data/crops-v7.json";
-// Experimental top/bottom bar threshold; production cache is never read or written.
+// Minimum combined top/bottom bar height for the v7 release cache.
 const MIN_VERTICAL_BAR_FRACTION = 0.03;
 const DEBUG_DIRECTORY = "@data/diagnostics";
 const DEBUG_PATH = `${DEBUG_DIRECTORY}/autocrop-debug.jsonl`;
@@ -88,7 +88,7 @@ function debugRecord(analysis, stage, details = {}) {
   try {
     if (!analysis.debugRecords) analysis.debugRecords = [];
     analysis.debugRecords.push(JSON.stringify({
-      timestamp: new Date().toISOString(), version: "1.5.0-rc.3", minVerticalBarFraction: MIN_VERTICAL_BAR_FRACTION,
+      timestamp: new Date().toISOString(), version: "1.5.0", minVerticalBarFraction: MIN_VERTICAL_BAR_FRACTION,
       path: analysis.path, stage, ...details,
     }));
   } catch (error) {
@@ -893,4 +893,4 @@ event.on("mpv.end-file", () => {
   updateDiagnosticMenu();
 });
 
-console.log(`Auto Crop 1.5.0-rc.3 loaded. Mode: ${activationMode()}; press C to toggle.`);
+console.log(`Auto Crop 1.5.0 loaded. Mode: ${activationMode()}; press C to toggle.`);

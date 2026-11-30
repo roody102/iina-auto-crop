@@ -1,7 +1,7 @@
 {
   "name": "Auto Crop",
   "identifier": "pl.roody102.iina.autocrop-ultrawide",
-  "version": "1.5.0-rc.3",
+  "version": "1.5.0",
   "description": "Safely removes top and bottom black bars in local videos, with optional manual Forced Crop for ultrawide viewing.",
   "author": {
     "name": "roody102"
@@ -18,5 +18,5 @@
     "file-system"
   ],
   "ghRepo": "roody102/iina-auto-crop",
-  "ghVersion": 1
+  "ghVersion": 2
 }

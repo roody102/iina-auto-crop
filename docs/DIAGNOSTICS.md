@@ -12,7 +12,7 @@ The tilde refers to your own account. The plugin identifier is the same for all 
 | diagnostics/autocrop-debug.jsonl | Current diagnostic log |
 | diagnostics/autocrop-debug.previous.jsonl | Previous log after rotation |
 
-Older crops-v6.json and crops-v6-beta-3pct.json are left untouched and ignored by RC.2. They are not logs. The Clear Cache command affects only the current cache.
+Older crops-v6.json and crops-v6-beta-3pct.json are left untouched and ignored by the release line since RC.2. They are not logs. The Clear Cache command affects only the current cache.
 
 ## Enable and collect a log
 1. Open a local video.

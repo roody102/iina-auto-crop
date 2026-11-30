@@ -1,6 +1,6 @@
 # Troubleshooting
 ## FFmpeg / FFprobe not found
-Install both tools using the [installation guide](INSTALLATION.md), then restart IINA. The plugin checks /opt/homebrew/bin and /usr/local/bin before IINA's PATH. Terminal may use different environment settings. Check the actual executable locations; do not copy arbitrary binaries or change system permissions to silence the message.
+Install both tools using the [installation guide](INSTALLATION.md), then restart IINA. The plugin checks /opt/homebrew/bin and /usr/local/bin before asking IINA to locate each tool by name. Terminal may use different environment settings. Check the actual executable locations; do not copy arbitrary binaries or change system permissions to silence the message.
 
 ## Auto declines a movie that appears to have bars
 Dark scenes, transitions, asymmetric boundaries, insufficient samples, or short/unknown duration can prevent a safe decision. “Analysis inconclusive” is a refusal to crop, not necessarily a decoder failure.
