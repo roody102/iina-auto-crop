@@ -1,4 +1,6 @@
 # Local verification — 2026-11-29
+
+> Historical record from the preparation of 1.5.0. Status statements and pending steps describe that stage, not the current release. See the [publication report](../../PUBLICATION.md) for the final outcome.
 Version: 1.5.0-rc.2. Not published or installed by this preparation task.
 
 - PASS: 686 differential comparisons against archived 1.4.5 with normalized cache path; diagnostics, menu, manual precedence, error paths, cache clearing and rotation checks.

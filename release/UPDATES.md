@@ -1,10 +1,7 @@
 # GitHub updates
 
 ## Configuration
-1.5.0 uses ghVersion 2. Native update from RC.3 passed on 2026-11-30.
-RC.3 uses ghRepo roody102/iina-auto-crop and ghVersion 1.
-The visible release version is 1.5.0; ghVersion is an independent increasing integer.
-RC.2 has no update metadata and must be replaced manually once.
+Published version 1.5.0 uses ghRepo roody102/iina-auto-crop and ghVersion 2. The visible version and the increasing integer update counter have different roles. Documentation-only edits leave both unchanged.
 
 ## Verified upstream behavior
 Source reviewed: IINA v1.5.1 and v1.5.2, iina/JavascriptPlugin.swift:
@@ -19,18 +16,20 @@ Therefore:
 - Update detection on main and the latest release installer must agree on version, ghVersion and identifier. A stale latest-release installer could otherwise be downloaded after a newer main counter is detected.
 - Keep experimental versions on another branch or repository. A prerelease label alone is not sufficient because main controls detection.
 - Do not increase main's counter for an experimental package intended only for manual testing.
-- Prepared 1.5.0 uses ghVersion 2; every later distributed update must increase it.
+- Published 1.5.0 uses ghVersion 2; every later distributed update must increase it.
 - Preserve identifier, preference keys and crops-v7.json across this update.
 
-## Native test completed on 2026-11-30
-User confirmed update to 1.5.0, restart, cache reuse without analysis, Auto mode and logging-off preserved, and no further update offered. The test used main.zip before the first release asset existed. Forced Crop was previously tested separately, not re-reported during this update test.
+## Verified release tests
+See the [publication report](PUBLICATION.md) for completed tests and their limits, and the [historical fresh-account report](archive/1.5.0/FRESH-ACCOUNT-TEST.md) for the original procedure and observations.
 
-### Procedure for future updates
-1. Manually install RC.3 (counter 1); preserve existing data and preferences.
-2. Finish publication review before making the repository public. Changing visibility requires the user's publication decision.
-3. Make reviewed 1.5.0 source public with counter 2. With no release asset yet, IINA downloads main.zip; keep main frozen. Test this path before publishing the first release asset. For later releases, keep main metadata and the latest release installer synchronized.
-4. From RC.3, check for updates in IINA and confirm the expected newer version is offered.
-5. Accept it and verify installed version/counter, Auto and Manual settings, cache reuse, diagnostics setting and Forced Crop on/off.
-6. Check again: no further update should be offered at an equal counter.
+## Procedure for future updates
+1. Keep a previous public installer as the starting point on the test account.
+2. Prepare and test the next version away from the stable main branch. Increment the visible version and ghVersion for a distributed update.
+3. Build the reviewed installer, verify its contents and checksum, and prepare a matching source tag.
+4. Coordinate publication of the release asset and main metadata. Do not expose a higher counter on main while the latest release still contains the old installer.
+5. From the previous installed version, check for updates in IINA, accept the update and restart.
+6. Verify the installed version, preferences, saved decisions, diagnostics and Auto/Forced Crop controls.
+7. Check for updates again: none should be offered at an equal counter.
+8. Verify anonymous asset downloads and agreement between source tag, installer and update metadata.
 
 Do not describe a metadata comparison, mock test or manual installer replacement as a successful native GitHub update.

@@ -25,4 +25,4 @@ Logging is off by default. A saved decision does not generate a fresh analysis. 
 Check that the local file is readable, the tools run, and FFmpeg supports its codec. Source-size failures and execution errors share the failure OSD. Read the diagnostic error and IINA console before assuming it is a format-detection issue.
 
 ## Restart, disable, or return to an earlier version
-Restart IINA after installing a replacement package. To recover, disable the plugin in IINA's plugin settings and restart. Keep a known-good installer. Old cache generations are not deleted or imported by this RC.
+Restart IINA after installing a replacement package. To recover, disable the plugin in IINA's plugin settings and restart. Keep a known-good installer. Old cache generations are not deleted or imported by version 1.5.0.

@@ -1,5 +1,7 @@
 # RC.3 verification — 2026-11-29
 
+> Historical record from the preparation of 1.5.0. Status statements and pending steps describe that stage, not the current release. See the [publication report](../../PUBLICATION.md) for the final outcome.
+
 - PASS: automatic regression suites (686 + 343 differential scenarios and Forced Crop/diagnostics/manual precedence cases).
 - PASS: runtime main.js identical to packaged RC.2 except version strings.
 - PASS: Info.json differs from RC.2 only in version, ghRepo and ghVersion.

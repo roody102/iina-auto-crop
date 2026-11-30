@@ -1,4 +1,6 @@
 # Source and attribution review — 2026-11-30
+
+> Historical record from the preparation of 1.5.0. Status statements and pending steps describe that stage, not the current release. See the [publication report](../../PUBLICATION.md) for the final outcome.
 Scope: current main.js, archived 1.4.5 test fixture, project working notes for 1.1.7, and upstream mpv TOOLS/lua/autocrop.lua (blob b8db1dc62b08216282dfb5e3c23fd1be424e99cb).
 
 The package contains this project's JavaScript and documentation; no FFmpeg, mpv or IINA binaries, libraries, copied Lua file or external JS dependencies are shipped.

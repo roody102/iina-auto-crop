@@ -1,4 +1,6 @@
 # Fresh-user-account test — 2026-11-30
+
+> Historical record from the preparation of 1.5.0. Status statements and pending steps describe that stage, not the current release. See the [publication report](../../PUBLICATION.md) for the final outcome.
 User report: all requested steps passed.
 
 Installed package: 1.5.0-rc.3, ghVersion 1.

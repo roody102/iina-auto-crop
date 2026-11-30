@@ -2,7 +2,7 @@
 ## 1. Install IINA
 Get IINA from [iina.io](https://iina.io/). Use a current IINA release **with plugin support**. The IINA version is separate from the Auto Crop version.
 
-Environment inspected on 2026-11-30: IINA 1.5.2, macOS 27.2.1, Apple Silicon, FFmpeg/FFprobe 8.1.2. RC.3 passed a fresh-user-account smoke test on this Mac; dependencies were already installed. Earlier RC checks used IINA 1.5.1. This is not a full compatibility matrix or a clean-machine dependency installation test; no exact minimum IINA/macOS version is claimed.
+Tested with IINA 1.5.x on Apple Silicon. The test configuration included macOS 27.2.1 and FFmpeg/FFprobe 8.1.2. Installation was checked on a separate macOS user account with these dependencies already installed. Other configurations and exact minimum versions have not been fully verified.
 
 ## 2. Install FFmpeg and FFprobe
 IINA's ability to play a movie does not mean the external tools are installed. Auto Crop requires both executable programs.
@@ -39,10 +39,10 @@ Press C to turn a crop off and C again to use the safe Auto workflow. An inconcl
 
 Diagnostic logging is optional and off by default. Enable it only when needed.
 
-## Upgrading from the beta
-Since RC.2, the release line uses **crops-v7.json** for Auto decisions. It leaves crops-v6.json and crops-v6-beta-3pct.json in place but does not import them. Upgrading from an older cache generation causes a fresh analysis as you open each video. Updating from RC.2 or RC.3 preserves the existing v7 cache. Preferences and diagnostic log locations stay the same. Forced Crop is never carried over as a saved decision.
+## Updates
+IINA can check for new Auto Crop versions and offer an update. Updates are not installed silently. You can also download the latest installer from GitHub Releases and open it with IINA, then restart IINA.
 
-## Updates and removal
-RC.3 and 1.5.0 include GitHub update metadata. IINA can check the public GitHub repository for a greater update counter and offer an update. This does not mean silent installation. RC.2 and earlier packages without update metadata need one manual replacement first.
+If an older test version does not offer updates, replace it manually with the public installer. Saved decisions from an older cache format are not imported, so some videos may be analyzed again. See the [cache guide](DIAGNOSTICS.md#cache-behavior) for details.
 
+## Removal
 To stop using Auto Crop, turn off an active crop, disable or remove the plugin in IINA's plugin settings, and restart IINA. Data retention after removal depends on IINA; the [data guide](DIAGNOSTICS.md) lists the plugin's own files if you want to inspect them. Do not delete IINA's entire plugins or settings directory.

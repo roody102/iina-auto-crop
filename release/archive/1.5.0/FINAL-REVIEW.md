@@ -1,4 +1,6 @@
 # Final preparation review — 2026-11-30
+
+> Historical record from the preparation of 1.5.0. Status statements and pending steps describe that stage, not the current release. See the [publication report](../../PUBLICATION.md) for the final outcome.
 Prepared version: 1.5.0, ghVersion 2. Not published.
 
 ## Verified

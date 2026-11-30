@@ -1,5 +1,7 @@
 # GitHub setup
 
+> Historical record from the preparation of 1.5.0. Status statements and pending steps describe that stage, not the current release. See the [publication report](../../PUBLICATION.md) for the final outcome.
+
 Current status (2026-11-29): user reports roody102/iina-auto-crop created. Public author: roody102; license: MIT. Account/repository creation instructions below are retained for reference.
 ## Account
 Create a personal account at [github.com/signup](https://github.com/signup). A free account is sufficient for this project. Choose a public username, verify your email and enable two-factor authentication. Keep recovery codes yourself; never put passwords, access tokens or codes in the repository or chat.
@@ -19,7 +21,7 @@ The username/repository pair will supply ghRepo in Info.json. Decide the public 
 IINA documents ghRepo and an increasing integer ghVersion for GitHub updates:
 [development guide](https://docs.iina.io/pages/dev-guide.html) and
 [distribution guide](https://docs.iina.io/pages/creating-plugins.html).
-RC.3 sets ghRepo to roody102/iina-auto-crop and ghVersion to 1. See [verified update behavior](UPDATES.md). Native update testing remains blocked by private repository visibility.
+RC.3 sets ghRepo to roody102/iina-auto-crop and ghVersion to 1. See [verified update behavior](../../UPDATES.md). Native update testing remains blocked by private repository visibility.
 
 Before publishing:
 1. Keep the configured ghRepo and increase ghVersion for each distributed update.

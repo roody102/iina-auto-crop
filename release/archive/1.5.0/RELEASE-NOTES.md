@@ -1,4 +1,6 @@
 # Auto Crop 1.5.0
+
+> Historical record from the preparation of 1.5.0. Status statements and pending steps describe that stage, not the current release. See the [publication report](../../PUBLICATION.md) for the final outcome.
 First public release — 2026-11-30.
 
 Auto Crop removes embedded top and bottom black bars during local video playback in IINA on macOS, without stretching or re-encoding.

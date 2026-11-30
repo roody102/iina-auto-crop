@@ -1,5 +1,5 @@
 # Reporting problems and contributing
-Use the repository's Issues tab after publication. Include plugin, IINA, macOS and FFmpeg versions; source dimensions; Auto or Forced Crop; the on-screen message; and the video timestamp where the picture looked wrong.
+Use the repository's Issues tab. Include plugin, IINA, macOS and FFmpeg versions; source dimensions; Auto or Forced Crop; the on-screen message; and the video timestamp where the picture looked wrong.
 
 Describe expected and observed behavior separately. Attach only a redacted diagnostic log or cache excerpt if needed. Do not attach copyrighted video files or private paths. See [diagnostics](docs/DIAGNOSTICS.md).
 

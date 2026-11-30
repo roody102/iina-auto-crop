@@ -12,7 +12,7 @@ You need **IINA with plugin support**, **FFmpeg and FFprobe installed separately
 
 Use a current IINA release. Recent testing used the IINA 1.5.x line; older-version compatibility has not been fully verified.
 
-Start with the [installation guide](docs/INSTALLATION.md). No account, API key, or separate test logger is required to run Auto Crop.
+Start with the [installation guide](docs/INSTALLATION.md). No account or API key is required to run Auto Crop.
 
 ## Controls
 | Action | Shortcut | What happens |
